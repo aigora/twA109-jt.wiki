@@ -7,3 +7,5 @@ Una vez introducidos los dorsales ya es posible modificar o visualizar las estad
 Al terminar el partido se guardan dos ficheros de texto, uno por cada equipo, donde aparecen los datos de cada dorsal y los puntos totales. Por falta de tiempo no ha sido posible incluir más estadísticas totales.
 
 Paralelamente se ha creado un contador de posesión que decrece desde 24 segundos hasta pararse en 0. La idea original era comunicar el Arduino con el programa en C y controlar el cronómetro desde el propio programa con opciones de START, STOP Y RESET. Desgraciadamente la conexión no ha funcionado bien y esto no se ha podido incluir en la versión final. 
+
+Si bien este código es funcional y sirve para el objetivo pensado es todavía ampliable, por ejemplo, se le podría añadir que controle quienes son los 5 jugadores de los 12 de cada equipo que están en el campo
